@@ -41,3 +41,19 @@ To be added.
 
 ## Author
 Sameer Manyar
+
+## Project Status
+- Page 1 (Executive Overview): completed
+- Pages 2 to 4 (Product Performance, Region and Customer, Discount Analysis): in progress
+
+## Dashboard Preview
+![Executive Overview](images/01_executive_overview.png)
+
+[Download dashboard PDF](reports/01_executive_overview.pdf)
+
+## Key Business Insights (from the dashboard)
+1. Sales grew from $0.48M in 2014 to $0.73M in 2017.
+2. Technology has the highest sales (about $0.84M).
+3. The Consumer segment is the largest (about $1.2M).
+4. Sales are highest in September, November and December.
+5. Overall profit margin is 12.5%, but Furniture has only about 2.5%.
