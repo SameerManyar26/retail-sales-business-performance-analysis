@@ -31,12 +31,6 @@ reports/     insights and documentation
 4. Dashboard (Power BI)
 5. Insights and recommendations
 
-## Key Insights
-To be added after the analysis is complete.
-
-## Dashboard Screenshots
-To be added.
-
 ## Author
 Sameer Manyar
 
