@@ -1,7 +1,5 @@
 # Retail Sales & Business Performance Analysis
 
-**Status:** In progress
-
 ## Business Problem
 Sales are growing, but profit is not growing at the same speed.
 The goal is to find which categories, regions and products perform well or badly, and how to improve profit.
