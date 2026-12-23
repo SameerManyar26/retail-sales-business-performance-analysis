@@ -71,7 +71,7 @@ select region,
 	round(sales, 2) as sales,
     round(profit, 2) as profit, 
     round(sales / profit*100, 2) as margin_pct,
-    rank() over(order by profit desc) as prodit_rank
+    rank() over(order by profit desc) as profit_rank
 from region_summary;
 
 
