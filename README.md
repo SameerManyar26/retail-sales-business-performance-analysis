@@ -49,3 +49,9 @@ Sameer Manyar
 3. The Consumer segment is the largest (about $1.2M).
 4. Sales are highest in September, November and December.
 5. Overall profit margin is 12.5%, but Furniture has only about 2.5%.
+
+## Excel Pivot Analysis
+![Excel Pivot Analysis](images/02_excel_pivot_analysis.png)
+
+Pivot tables and charts for category, sub-category, region, year and discount analysis:
+[excel/retail_sales_pivot_analysis.xlsx](excel/retail_sales_pivot_analysis.xlsx)
